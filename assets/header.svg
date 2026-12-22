@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="214" viewBox="0 0 900 214" role="img" aria-label="Hello, I'm Manusha Sathsara">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="48%" stop-color="#182752"/>
+      <stop offset="78%" stop-color="#2c225a"/>
+      <stop offset="100%" stop-color="#3c265f"/>
+    </linearGradient>
+    <radialGradient id="softGlowA" cx="80%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#7c5cbf" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#182752" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="softGlowB" cx="46%" cy="88%" r="55%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0b132b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#7aa2f7" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.04"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="waveLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#93c5fd" stop-opacity="0.0"/>
+      <stop offset="42%" stop-color="#93c5fd" stop-opacity="0.22"/>
+      <stop offset="82%" stop-color="#d8b4fe" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#d8b4fe" stop-opacity="0.08"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="899" height="213" rx="10" ry="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="900" height="214" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="900" height="214" fill="url(#softGlowA)"/>
+    <rect x="0" y="0" width="900" height="214" fill="url(#softGlowB)"/>
+
+    <!-- Flowing layered silk waves -->
+    <path d="M -20 175 C 140 70, 310 15, 500 58 C 660 95, 760 12, 920 28 L 920 230 L -20 230 Z" fill="url(#wave2)"/>
+    <path d="M -20 198 C 190 120, 355 55, 560 98 C 715 130, 800 58, 920 72 L 920 230 L -20 230 Z" fill="url(#wave1)"/>
+    <path d="M 110 218 C 280 140, 420 78, 600 118 C 735 148, 820 96, 920 108 L 920 230 L 110 230 Z" fill="#1e1b4b" fill-opacity="0.32"/>
+    <path d="M -20 175 C 140 70, 310 15, 500 58 C 660 95, 760 12, 920 28" fill="none" stroke="url(#waveLine)" stroke-width="1.2"/>
+    <path d="M -20 198 C 190 120, 355 55, 560 98 C 715 130, 800 58, 920 72" fill="none" stroke="url(#waveLine)" stroke-width="1"/>
+    <path d="M 210 0 C 370 68, 520 78, 700 18 C 790 -12, 855 -8, 910 10" fill="none" stroke="#c4b5fd" stroke-opacity="0.16" stroke-width="1"/>
+
+    <!-- Typography -->
+    <text x="38" y="96" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="0.4">HELLO, I&apos;M MANUSHA SATHSARA</text>
+    <text x="38" y="126" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" letter-spacing="0.2">Information Systems Undergraduate  ·  AI &amp; RAG Systems  ·  Full-Stack Engineering</text>
+
+    <!-- Subtle frosted tagline pill -->
+    <rect x="38" y="148" width="493" height="30" rx="15" ry="15" fill="#0d1117" fill-opacity="0.40" stroke="#e2e8f0" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="54" y="167.5" fill="#dbe4f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Building multi-tenant SaaS platforms, intelligent retrieval pipelines, and crisp interfaces.</text>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="213" rx="10" ry="10" fill="none" stroke="#30363d" stroke-opacity="0.7" stroke-width="1"/>
+</svg>
